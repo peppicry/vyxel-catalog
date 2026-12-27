@@ -29,15 +29,25 @@ Nas configurações do Vyxel Apps, procure por `repo` e abra a opção para adic
 
 ## Add to F-Droid
 
-This is a repository maintained by peppicry, independent of the main F-Droid repository. Copy the full address into **Repositories** in the F-Droid client. Verify the fingerprint below before adding the repository.
+This independent repository is maintained by peppicry. In F-Droid, open **Repositories → +**. Scan the [QR code](fdroid/peppicry.png) or paste the entire address below. Check the [two apps and their icons](docs/fdroid-2.0.3.png) and tap **Add repository**.
+
+<img src="fdroid/peppicry.png" width="260" alt="QR code for the peppicry F-Droid repository with its signing fingerprint">
 
 ```text
 https://raw.githubusercontent.com/peppicry/vyxel-catalog/main/fdroid/repo?fingerprint=5FDC3C9657785AA175E2B67D535DBA8D924F5386E735DB04A40CC6B79DC9766D
 ```
 
-No aplicativo F-Droid, adicione o endereço acima em **Repositórios**. Esta fonte é mantida por peppicry. A assinatura dos APKs é a mesma das versões no GitHub. O Spectra 0.4.2 é um pré-lançamento. Por padrão, ele consulta o GitHub e baixa atualizações por Wi-Fi. Para desativar esse recurso, abra **Configurações → Atualizações do Spectra** no aplicativo.
+**Hz Monitor** has an **Install** button on its page. For the **Spectra** pre-release, scroll down to **Versions → 0.4.2 → Install**.
 
 The [F-Droid index](fdroid/repo/index-v2.json) serves the original signed releases. Spectra 0.4.2 is a pre-release that checks GitHub and downloads updates over Wi-Fi by default. To turn this off, open **Settings → App updates** in Spectra.
+
+### Como instalar pelo F-Droid
+
+1. Abra **Repositórios → +** no F-Droid. Leia o [QR Code](fdroid/peppicry.png) em outra tela ou cole o endereço completo acima, incluindo a impressão digital.
+2. Confira o nome **peppicry** e [os dois ícones](docs/fdroid-2.0.3.png). Toque em **Adicionar repositório**. Essa é uma fonte independente mantida pelo desenvolvedor.
+3. Na página do **Hz Monitor**, toque em **Instalar**. No **Spectra**, role até [**Versões → 0.4.2 → Instalar**](docs/fdroid-spectra.png). O Spectra está em pré-lançamento.
+
+Os APKs têm a mesma assinatura das versões no GitHub. O Spectra 0.4.2 consulta o GitHub e baixa atualizações por Wi-Fi por padrão. Para desativar o recurso, abra **Configurações → Atualizações do Spectra** no aplicativo.
 
 ## Verify the files
 

@@ -3,6 +3,8 @@
 !/README.md
 !/docs/
 !/docs/vyxel-1.2.0.png
+!/docs/fdroid-2.0.3.png
+!/docs/fdroid-spectra.png
 !/repo/
 !/repo/*.apk
 !/repo/index-v1.jar
@@ -15,6 +17,7 @@
 !/repo/*/en-US/phoneScreenshots/
 !/repo/*/en-US/phoneScreenshots/*.png
 !/fdroid/
+!/fdroid/peppicry.png
 !/fdroid/repo/
 !/fdroid/repo/*.apk
 !/fdroid/repo/entry.jar
