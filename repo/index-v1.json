@@ -1,0 +1,120 @@
+{
+  "repo": {
+    "timestamp": 1798413098293,
+    "version": 20002,
+    "name": "peppicry",
+    "description": "Hz Monitor and Spectra – Display Color Control for Vyxel Apps",
+    "address": "https://raw.githubusercontent.com/peppicry/vyxel-catalog/main/repo"
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "packageName": "dev.rodrigo.hzmonitor",
+      "name": "Hz Monitor",
+      "summary": "Track refresh rate in the status bar and set per-app display profiles.",
+      "description": "See the refresh rate Android reports in your status bar and review the last 60 seconds on a graph. Monitoring works without Shizuku. Authorize Shizuku to set refresh rate limits, create per-app profiles and test resolution or density changes.",
+      "icon": "dev.rodrigo.hzmonitor.24.png",
+      "authorName": "peppicry",
+      "sourceCode": "https://github.com/peppicry/Hz-Monitor",
+      "webSite": "https://github.com/peppicry/Hz-Monitor",
+      "issueTracker": "https://github.com/peppicry/Hz-Monitor/issues",
+      "categories": [
+        "System"
+      ],
+      "added": 1797860183000,
+      "lastUpdated": 1797860183000,
+      "localized": {
+        "en-US": {
+          "name": "Hz Monitor",
+          "summary": "Track refresh rate in the status bar and set per-app display profiles.",
+          "description": "See the refresh rate Android reports in your status bar and review the last 60 seconds on a graph. Monitoring works without Shizuku. Authorize Shizuku to set refresh rate limits, create per-app profiles and test resolution or density changes.",
+          "phoneScreenshots": [
+            "monitor.png",
+            "indicator.png",
+            "rates.png",
+            "profiles.png",
+            "resolution.png",
+            "appearance.png"
+          ]
+        }
+      }
+    },
+    {
+      "packageName": "app.spectra",
+      "name": "Spectra – Display Color Control",
+      "summary": "Pre-release · Preview display colors and save color profiles for individual apps.",
+      "description": "Version 0.4.2 is a pre-release. Preview screen colors on a photo and save profiles for individual apps. Shizuku with system access unlocks the full editor for saturation, contrast, RGB and white balance. With ADB shell access, you can reduce saturation and use supported Android filters.",
+      "icon": "app.spectra.8.png",
+      "authorName": "peppicry",
+      "sourceCode": "https://github.com/peppicry/Spectra",
+      "webSite": "https://github.com/peppicry/Spectra",
+      "issueTracker": "https://github.com/peppicry/Spectra/issues",
+      "categories": [
+        "System"
+      ],
+      "added": 1798409106000,
+      "lastUpdated": 1798409106000,
+      "localized": {
+        "en-US": {
+          "name": "Spectra – Display Color Control",
+          "summary": "Pre-release · Preview display colors and save color profiles for individual apps.",
+          "description": "Version 0.4.2 is a pre-release. Preview screen colors on a photo and save profiles for individual apps. Shizuku with system access unlocks the full editor for saturation, contrast, RGB and white balance. With ADB shell access, you can reduce saturation and use supported Android filters.",
+          "phoneScreenshots": [
+            "home.png",
+            "profiles.png",
+            "lab.png",
+            "appearance.png",
+            "hsl.png"
+          ]
+        }
+      }
+    }
+  ],
+  "packages": {
+    "dev.rodrigo.hzmonitor": [
+      {
+        "packageName": "dev.rodrigo.hzmonitor",
+        "versionName": "1.6.0",
+        "versionCode": 24,
+        "apkName": "Hz-Monitor-1.6.0.apk",
+        "hash": "20cd8c330f96f3e9e311eb51e0cead598c62564194d3ee3631d2ea2a56979f97",
+        "hashType": "sha256",
+        "signer": "36a12db0f9b51603968cfdf76c238f08c2a0f32837cb5d9d829ea079718c50e1",
+        "size": 3462697,
+        "minSdkVersion": 26,
+        "targetSdkVersion": 37,
+        "added": 1797860183000,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ]
+      }
+    ],
+    "app.spectra": [
+      {
+        "packageName": "app.spectra",
+        "versionName": "0.4.2",
+        "versionCode": 8,
+        "apkName": "Spectra-0.4.2-release.apk",
+        "hash": "71e21b8464d114bb2ef0c4ec0ddd2fe7d536c37390c20ddd59f2ec68419521ec",
+        "hashType": "sha256",
+        "signer": "36a12db0f9b51603968cfdf76c238f08c2a0f32837cb5d9d829ea079718c50e1",
+        "size": 12707645,
+        "minSdkVersion": 24,
+        "targetSdkVersion": 37,
+        "added": 1798409106000,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ]
+      }
+    ]
+  }
+}

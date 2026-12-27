@@ -1,0 +1,14 @@
+*
+!/.gitignore
+!/README.md
+!/repo/
+!/repo/*.apk
+!/repo/index-v1.jar
+!/repo/index-v1.json
+!/repo/icons-640/
+!/repo/icons-640/*.png
+!/repo/app.spectra/
+!/repo/dev.rodrigo.hzmonitor/
+!/repo/*/en-US/
+!/repo/*/en-US/phoneScreenshots/
+!/repo/*/en-US/phoneScreenshots/*.png
