@@ -1,6 +1,8 @@
 *
 !/.gitignore
 !/README.md
+!/docs/
+!/docs/vyxel-1.2.0.png
 !/repo/
 !/repo/*.apk
 !/repo/index-v1.jar

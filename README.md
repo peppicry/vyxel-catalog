@@ -19,11 +19,11 @@ https://raw.githubusercontent.com/peppicry/vyxel-catalog/main/repo?fingerprint=5
 2. Tap **Add custom repo**, enter `peppicry` as the name and paste the address into **Repository URL**.
 3. Save and open **peppicry**. Look for **Fingerprint verified** above the two apps.
 
-The icons appear inside this catalog. Vyxel handles its general GitHub search separately.
+The [catalog preview](docs/vyxel-1.2.0.png) shows both icons and the verified signature in Vyxel Apps 1.2.0. Vyxel handles its general GitHub search separately.
 
 ## Como adicionar em português
 
-Nas configurações do Vyxel Apps, procure por `repo` e abra a opção para adicionar um repositório próprio. Use o nome `peppicry`, cole o endereço completo acima e salve. Abra o catálogo para ver os dois ícones e a confirmação da assinatura.
+Nas configurações do Vyxel Apps, procure por `repo` e abra a opção para adicionar um repositório próprio. Use o nome `peppicry`, cole o endereço completo acima e salve. Toque em **Browse** para ver [os dois ícones e a confirmação da assinatura](docs/vyxel-1.2.0.png). A busca geral do GitHub continua usando o avatar do autor.
 
 ## Verify the files
 
