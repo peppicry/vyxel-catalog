@@ -1,4 +1,4 @@
-# peppicry for Vyxel Apps
+# peppicry for Vyxel Apps and F-Droid
 
 A developer catalog for two Android display tools. Each listing has its own icon, screenshots and a copy of the APK signed by peppicry.
 
@@ -6,6 +6,8 @@ A developer catalog for two Android display tools. Each listing has its own icon
 | --- | --- | --- | --- |
 | <img src="repo/icons-640/dev.rodrigo.hzmonitor.24.png" width="56" alt="Hz Monitor"> | [Hz Monitor](https://github.com/peppicry/Hz-Monitor) | [1.6.0](https://github.com/peppicry/Hz-Monitor/releases/tag/v1.6.0) | `dev.rodrigo.hzmonitor` |
 | <img src="repo/icons-640/app.spectra.8.png" width="56" alt="Spectra"> | [Spectra – Display Color Control](https://github.com/peppicry/Spectra) | [0.4.2 pre-release](https://github.com/peppicry/Spectra/releases/tag/v0.4.2) | `app.spectra` |
+
+[Vyxel Apps](#add-to-vyxel-apps) · [F-Droid](#add-to-f-droid)
 
 ## Add to Vyxel Apps
 
@@ -24,6 +26,18 @@ The [catalog preview](docs/vyxel-1.2.0.png) shows both icons and the verified si
 ## Como adicionar em português
 
 Nas configurações do Vyxel Apps, procure por `repo` e abra a opção para adicionar um repositório próprio. Use o nome `peppicry`, cole o endereço completo acima e salve. Toque em **Browse** para ver [os dois ícones e a confirmação da assinatura](docs/vyxel-1.2.0.png). A busca geral do GitHub continua usando o avatar do autor.
+
+## Add to F-Droid
+
+This is a repository maintained by peppicry, independent of the main F-Droid repository. Copy the full address into **Repositories** in the F-Droid client. Verify the fingerprint below before adding the repository.
+
+```text
+https://raw.githubusercontent.com/peppicry/vyxel-catalog/main/fdroid/repo?fingerprint=5FDC3C9657785AA175E2B67D535DBA8D924F5386E735DB04A40CC6B79DC9766D
+```
+
+No aplicativo F-Droid, adicione o endereço acima em **Repositórios**. Esta fonte é mantida por peppicry. A assinatura dos APKs é a mesma das versões no GitHub. O Spectra 0.4.2 é um pré-lançamento. Por padrão, ele consulta o GitHub e baixa atualizações por Wi-Fi. Para desativar esse recurso, abra **Configurações → Atualizações do Spectra** no aplicativo.
+
+The [F-Droid index](fdroid/repo/index-v2.json) serves the original signed releases. Spectra 0.4.2 is a pre-release that checks GitHub and downloads updates over Wi-Fi by default. To turn this off, open **Settings → App updates** in Spectra.
 
 ## Verify the files
 

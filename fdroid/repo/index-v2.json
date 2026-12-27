@@ -1,0 +1,302 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "peppicry"
+    },
+    "description": {
+      "en-US": "Hz Monitor and Spectra from the developer. Spectra is a pre-release.",
+      "pt-BR": "Hz Monitor e Spectra, direto do desenvolvedor. O Spectra está em pré-lançamento.",
+      "de-DE": "Hz Monitor und Spectra direkt vom Entwickler. Spectra ist eine Vorabversion."
+    },
+    "address": "https://raw.githubusercontent.com/peppicry/vyxel-catalog/main/fdroid/repo",
+    "timestamp": 1798414830919,
+    "icon": {
+      "en-US": {
+        "name": "/icons/peppicry.png",
+        "sha256": "9788ae07a85789e9c329f730c95674ece10885aabd267b7b613c8eb36408fd2e",
+        "size": 3292
+      }
+    },
+    "categories": {
+      "System": {
+        "name": {
+          "en-US": "System",
+          "pt-BR": "Sistema",
+          "de-DE": "System"
+        }
+      }
+    },
+    "releaseChannels": {
+      "Beta": {
+        "name": {
+          "en-US": "Pre-release",
+          "pt-BR": "Pré-lançamento",
+          "de-DE": "Vorabversion"
+        }
+      }
+    }
+  },
+  "packages": {
+    "dev.rodrigo.hzmonitor": {
+      "metadata": {
+        "authorName": "peppicry",
+        "sourceCode": "https://github.com/peppicry/Hz-Monitor",
+        "webSite": "https://github.com/peppicry/Hz-Monitor",
+        "issueTracker": "https://github.com/peppicry/Hz-Monitor/issues",
+        "added": 1797860183000,
+        "lastUpdated": 1797860183000,
+        "categories": [
+          "System"
+        ],
+        "license": "Apache-2.0",
+        "name": {
+          "en-US": "Hz Monitor",
+          "pt-BR": "Hz Monitor"
+        },
+        "summary": {
+          "en-US": "See the refresh rate in the status bar and compare it across apps",
+          "pt-BR": "Acompanhe a taxa de atualização na barra de status e compare seus apps"
+        },
+        "description": {
+          "en-US": "<p>Watch the refresh rate change as you scroll, pause or switch apps. A Quick Settings tile turns the status bar indicator on and off. The graph shows the last 60 seconds, and the session statistics include the minimum, maximum and time-weighted average.</p><p>The reading comes from the display service. A game can render 45 frames per second while the display reports 90 Hz. The indicator will show 90 Hz.</p><p>Monitoring works without Shizuku and needs no internet connection. With Shizuku access you can set refresh rate limits and test changes to resolution and density. Experimental per-app profiles also need Usage Access to follow the foreground app.</p><p>The interface is in Brazilian Portuguese.</p>",
+          "pt-BR": "<p>Veja como a taxa de atualização muda ao rolar a tela, parar ou trocar de app. O atalho nas Configurações rápidas liga e desliga o indicador na barra de status. O gráfico mostra os últimos 60 segundos. As estatísticas da sessão incluem a mínima, a máxima e a média ponderada pelo tempo em cada frequência.</p><p>O indicador usa o valor informado pelo sistema. Se um jogo renderizar 45 quadros por segundo e a tela informar 90 Hz, o indicador mostrará 90 Hz.</p><p>O monitoramento funciona sem Shizuku e sem internet. Com a autorização do Shizuku, você pode ajustar os limites de frequência e testar alterações de resolução e densidade. Os perfis experimentais por app também precisam de acesso ao uso para identificar o aplicativo em primeiro plano.</p>"
+        },
+        "preferredSigner": "36a12db0f9b51603968cfdf76c238f08c2a0f32837cb5d9d829ea079718c50e1",
+        "icon": {
+          "en-US": {
+            "name": "/icons/dev.rodrigo.hzmonitor.24.png",
+            "sha256": "776e46906c96892f24ee5566d7ff514b3dfb1c9add2f9ee53035fabc2bdca3c2",
+            "size": 1201593
+          }
+        },
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/dev.rodrigo.hzmonitor/en-US/phoneScreenshots/1.png",
+                "sha256": "4c4057157490dcebd231277e5c3637bbeb94d482c54ea996062f977400747135",
+                "size": 97878
+              },
+              {
+                "name": "/dev.rodrigo.hzmonitor/en-US/phoneScreenshots/2.png",
+                "sha256": "19dcf175daab3f94852e410b668143c180c30e3426e28c9ad7d778e40a6faaae",
+                "size": 71571
+              },
+              {
+                "name": "/dev.rodrigo.hzmonitor/en-US/phoneScreenshots/3.png",
+                "sha256": "3b1584956fb21f65ede410761c5874f88ab40795f6368fa25f3b353f664c3152",
+                "size": 95797
+              },
+              {
+                "name": "/dev.rodrigo.hzmonitor/en-US/phoneScreenshots/4.png",
+                "sha256": "76b3e4c02d2fae94f0ed28d8c7556e6a9ba7b620aefd093202eea2d2a4169e7b",
+                "size": 108074
+              },
+              {
+                "name": "/dev.rodrigo.hzmonitor/en-US/phoneScreenshots/5.png",
+                "sha256": "8b4d0e02a96898ac815980450f8853abe82dd8f6e64e394c79dac4c3c6e32745",
+                "size": 128344
+              },
+              {
+                "name": "/dev.rodrigo.hzmonitor/en-US/phoneScreenshots/6.png",
+                "sha256": "db4a0b8ee0396d7460681a3930f623c55d4c3f439f066f4525ccd01cbd08b064",
+                "size": 103190
+              }
+            ]
+          }
+        },
+        "changelog": "https://github.com/peppicry/Hz-Monitor/releases/tag/v1.6.0"
+      },
+      "versions": {
+        "20cd8c330f96f3e9e311eb51e0cead598c62564194d3ee3631d2ea2a56979f97": {
+          "added": 1797860183000,
+          "file": {
+            "name": "/Hz-Monitor-1.6.0.apk",
+            "sha256": "20cd8c330f96f3e9e311eb51e0cead598c62564194d3ee3631d2ea2a56979f97",
+            "size": 3462697
+          },
+          "manifest": {
+            "versionCode": 24,
+            "versionName": "1.6.0",
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 37
+            },
+            "signer": {
+              "sha256": [
+                "36a12db0f9b51603968cfdf76c238f08c2a0f32837cb5d9d829ea079718c50e1"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "moe.shizuku.manager.permission.API_V23"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.PACKAGE_USAGE_STATS"
+              },
+              {
+                "name": "dev.rodrigo.hzmonitor.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ],
+            "features": []
+          },
+          "whatsNew": {
+            "en-US": "The monitor pairs a new gauge with a 60-second history. The display controls show the active mode and confirmed limits together. You can collapse the graph and keep session statistics visible.",
+            "pt-BR": "O monitor combina um novo medidor com o histórico de 60 segundos. Os controles de tela mostram juntos o modo ativo e os limites confirmados. Ao recolher o gráfico, as estatísticas da sessão continuam visíveis."
+          }
+        }
+      }
+    },
+    "app.spectra": {
+      "metadata": {
+        "authorName": "peppicry",
+        "sourceCode": "https://github.com/peppicry/Spectra",
+        "webSite": "https://github.com/peppicry/Spectra",
+        "issueTracker": "https://github.com/peppicry/Spectra/issues",
+        "added": 1798409106000,
+        "lastUpdated": 1798409106000,
+        "categories": [
+          "System"
+        ],
+        "license": "Apache-2.0",
+        "name": {
+          "de-DE": "Spectra – Display Color Control",
+          "en-US": "Spectra – Display Color Control",
+          "pt-BR": "Spectra – Display Color Control"
+        },
+        "summary": {
+          "de-DE": "Vorabversion · Bildschirmfarben an einem Foto testen und Profile für einzelne Apps speichern",
+          "en-US": "Pre-release · Preview display colors on a photo and save a profile for each app",
+          "pt-BR": "Pré-lançamento · Teste cores em uma foto e salve um perfil de tela para cada aplicativo"
+        },
+        "description": {
+          "de-DE": "<p>Probiere für das Lesen einen wärmeren Farbton aus oder passe die Sättigung für ein Spiel an. Speichere Profile, ordne sie einzelnen Apps zu und wähle, welche Farben nach dem Verlassen einer App wiederhergestellt werden.</p><p>Im Demomodus kannst du ein Beispielfoto gedrückt halten, um deine Änderungen mit dem Original zu vergleichen. Dafür brauchst du keine besonderen Berechtigungen. Im Labor kannst du einzelne Farbkanäle einstellen und Übergänge ausprobieren.</p><p>Welche Einstellungen für den gesamten Bildschirm verfügbar sind, hängt von den Funktionen des Systems ab. Mit Shizuku über die ADB-Shell kannst du die Sättigung verringern und unterstützte Systemfilter nutzen. Der vollständige Editor erfordert Systemrechte über Shizuku. Der optionale Bedienungshilfedienst erkennt zum Profilwechsel die aktive App, ohne Bildschirminhalte zu lesen.</p><p>Diese Vorabversion stammt von GitHub. Die App sucht standardmäßig auf GitHub nach Updates und lädt sie über WLAN herunter. Das lässt sich in den Einstellungen unter App-Updates abschalten.</p>",
+          "en-US": "<p>Try a warmer screen for reading or a different saturation level for a game. Save profiles, assign them to apps and choose which colors to restore when you leave.</p><p>In Demo mode, use a sample photo and hold it to compare your changes with the original. The preview works without special permissions. In the Lab you can adjust individual color channels and preview transitions.</p><p>System-wide changes depend on the available display controls. Shizuku with the ADB shell can reduce saturation and use supported system filters. The full editor needs system-level access through Shizuku. The optional accessibility service identifies the foreground app to switch profiles. It does not read screen content.</p><p>This is the original GitHub pre-release. By default it checks GitHub for updates and downloads available updates over Wi-Fi. You can turn this off in Settings → App updates.</p>",
+          "pt-BR": "<p>Experimente um tom mais quente para leitura ou ajuste a saturação para um jogo. Salve perfis, associe cada um a um app e escolha quais cores restaurar quando sair.</p><p>No modo de demonstração, mantenha o dedo sobre uma foto de exemplo para comparar o ajuste com a imagem original. A prévia funciona sem permissões especiais. No laboratório, você pode ajustar os canais de cor e visualizar transições.</p><p>As mudanças na tela inteira dependem dos controles disponíveis. Com Shizuku via ADB, é possível reduzir a saturação e usar os filtros compatíveis do sistema. O editor completo exige acesso de sistema pelo Shizuku. O serviço de acessibilidade opcional identifica o app em primeiro plano para alternar os perfis, sem ler o conteúdo da tela.</p><p>Este é o pré-lançamento original do GitHub. Por padrão, o app consulta o GitHub e baixa atualizações disponíveis por Wi-Fi. Você pode desativar isso em Configurações → Atualizações do Spectra.</p>"
+        },
+        "preferredSigner": "36a12db0f9b51603968cfdf76c238f08c2a0f32837cb5d9d829ea079718c50e1",
+        "icon": {
+          "en-US": {
+            "name": "/icons/app.spectra.8.png",
+            "sha256": "8dc4816013f3a19609d64c278d757fdb0f77e475b8f8641a5e3b8260239c608c",
+            "size": 27856
+          }
+        },
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/app.spectra/en-US/phoneScreenshots/1.png",
+                "sha256": "52d19a5bf00b8154c4645491c8ca5f026a80e8612308202048566c5a5943b08c",
+                "size": 623327
+              },
+              {
+                "name": "/app.spectra/en-US/phoneScreenshots/2.png",
+                "sha256": "4a5ba1ef0ae7334fd7b9feaf058890e844823c371a0f7607599288f56024a7e0",
+                "size": 100103
+              },
+              {
+                "name": "/app.spectra/en-US/phoneScreenshots/3.png",
+                "sha256": "6f35cda553e95bc4d6cf90ae7da90b70da66389761773d27046e7c3c13034a5d",
+                "size": 369055
+              },
+              {
+                "name": "/app.spectra/en-US/phoneScreenshots/4.png",
+                "sha256": "2d4b2a5567746ba7e49bf6cec4ad871e207a2e3c2d460e20a9de5671498860df",
+                "size": 160343
+              },
+              {
+                "name": "/app.spectra/en-US/phoneScreenshots/5.png",
+                "sha256": "98912a2b7d255d43cc8df32cf9059379bc937e9bf4798d2bd67deb06bf33da5e",
+                "size": 158727
+              }
+            ]
+          }
+        },
+        "changelog": "https://github.com/peppicry/Spectra/releases/tag/v0.4.2"
+      },
+      "versions": {
+        "71e21b8464d114bb2ef0c4ec0ddd2fe7d536c37390c20ddd59f2ec68419521ec": {
+          "added": 1798409106000,
+          "file": {
+            "name": "/Spectra-0.4.2-release.apk",
+            "sha256": "71e21b8464d114bb2ef0c4ec0ddd2fe7d536c37390c20ddd59f2ec68419521ec",
+            "size": 12707645
+          },
+          "manifest": {
+            "versionCode": 8,
+            "versionName": "0.4.2",
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 37
+            },
+            "signer": {
+              "sha256": [
+                "36a12db0f9b51603968cfdf76c238f08c2a0f32837cb5d9d829ea079718c50e1"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+              },
+              {
+                "name": "app.spectra.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "moe.shizuku.manager.permission.API_V23"
+              }
+            ],
+            "features": []
+          },
+          "whatsNew": {
+            "de-DE": "Spectra kann nach dem Start ein Profil wiederherstellen, sobald Shizuku verfügbar ist. Fehlt das letzte Profil, verwendet die App das Standardprofil. Eine manuelle Änderung beendet die Wartezeit. Nach einem unterbrochenen Farbtest prüft Spectra auch die zuvor verwendete Zugriffsmethode.",
+            "en-US": "Spectra can restore a profile when Shizuku becomes available after startup. If your last profile is missing, Spectra uses your default. A manual adjustment stops the wait. Recovery after an interrupted color test also checks the previous access method.",
+            "pt-BR": "O Spectra pode restaurar o perfil quando o Shizuku ficar disponível após a inicialização. Se o último perfil estiver ausente, o app usa o padrão. Um ajuste manual encerra a espera. A recuperação de um teste de cor interrompido também confere o método de acesso anterior."
+          },
+          "releaseChannels": [
+            "Beta"
+          ]
+        }
+      }
+    }
+  }
+}
